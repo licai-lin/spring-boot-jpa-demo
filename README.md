@@ -19,8 +19,13 @@ After connecting, run `SELECT * FROM CUSTOMER ORDER BY ID;`. The database is rec
 
 Run `./mvnw test` to test the repository or `./mvnw clean verify` to build and verify the executable JAR in `target/`.
 
+## OpenAPI documentation
+
+With the demo running, open [Swagger UI](http://127.0.0.1:8080/swagger-ui.html) or the generated [OpenAPI JSON](http://127.0.0.1:8080/docs).
+
 ## Guides
 
 1. [Set up the H2 console](docs/01-h2-console-setup.md) — Configure the console, inspect the H2 table, and connect to a MySQL database from the same UI.
 2. [Understand the Spring Data JPA demo](docs/02-jpa.md) — Follow the customer entity, repository methods, startup queries, and repository test.
 3. [Understand `CrudRepository` and write a derived query](docs/03-customer-repository-derived-query.md) — See what `CustomerRepository` inherits and try a query that filters by two fields.
+4. [Use Swagger UI and OpenAPI](docs/004-springdoc-openapi.md) — Find the local URLs and configure the paths for the browser UI and JSON specification.
