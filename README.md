@@ -23,3 +23,4 @@ Run `./mvnw test` to test the repository or `./mvnw clean verify` to build and v
 
 1. [Set up the H2 console](docs/01-h2-console-setup.md) — Configure the console, inspect the H2 table, and connect to a MySQL database from the same UI.
 2. [Understand the Spring Data JPA demo](docs/02-jpa.md) — Follow the customer entity, repository methods, startup queries, and repository test.
+3. [Understand `CrudRepository` and write a derived query](docs/03-customer-repository-derived-query.md) — See what `CustomerRepository` inherits and try a query that filters by two fields.
