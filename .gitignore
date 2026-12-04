@@ -1,0 +1,18 @@
+# Maven build output
+/target/
+
+# IDE project files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.springBeans
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local environment
+.env
